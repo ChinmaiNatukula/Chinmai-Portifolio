@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natukula Chinmai | AI & ML Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Natukula Chinmai, an AI & ML Engineering student, Full Stack Developer, and Data Enthusiast from Markapur, India.">
+  <meta name="keywords" content="Natukula Chinmai, AI Engineer, ML Engineer, Full Stack Developer, Portfolio, QIS College">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <div class="loader-text">INITIALIZING</div>
+  </div>
+
+  <!-- NEURAL CANVAS -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">NC.</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" title="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div id="nav-overlay"></div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge"><span class="dot"></span> Available for Opportunities</div>
+        <h1 class="hero-name">
+          Natukula<br><span class="grad-text">Chinmai</span>
+        </h1>
+        <div class="hero-tagline">
+          <span id="typing-text"></span><span class="cursor"></span>
+        </div>
+        <p class="hero-desc">
+          Building intelligent systems and scalable solutions using AI, ML &amp; Full Stack technologies.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary"><i class="fas fa-code-branch"></i> View Projects</a>
+          <a href="#" class="btn btn-outline" id="download-resume"><i class="fas fa-download"></i> Download Resume</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://linkedin.com/in/natukula-chinmai" class="social-link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/ChinmaiNatukula" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:natukulachinmai@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="profile-wrapper">
+          <div class="profile-glow"></div>
+          <div class="profile-ring"></div>
+          <div class="profile-img-wrap">
+            <div class="profile-avatar">NC</div>
+          </div>
+           <!-- ✅ YOUR PHOTO ADDED HERE -->
+    <div class="profile-img-wrap">
+      <img src="profile.jpeg" alt="Natukula Chinmai" class="profile-photo">
+    </div>
+          <div class="floating-badge fb-1">
+            <span class="icon">🤖</span> AI & ML
+          </div>
+          <div class="floating-badge fb-2">
+            <span class="icon">📊</span> Data Science
+          </div>
+          <div class="floating-badge fb-3">
+            <span class="icon">💻</span> Full Stack
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <div class="section-label">Introduction</div>
+          <h2 class="about-title">About <span class="grad">Me</span></h2>
+          <p>
+            I am a B.Tech student specializing in <strong>Artificial Intelligence and Machine Learning</strong> at QIS College of Engineering and Technology, Markapur, India. My passion lies in applying cutting-edge ML techniques to build intelligent, impactful solutions.
+          </p>
+          <p>
+            With a strong foundation in cloud technologies, full-stack development, and data analytics, I thrive in collaborative environments and love solving complex real-world problems. I continuously upskill to stay ahead in the ever-evolving AI/ML landscape.
+          </p>
+          <div class="strengths">
+            <div class="strength-card">
+              <div class="strength-icon">🧠</div>
+              <div class="strength-name">Problem Solving</div>
+            </div>
+            <div class="strength-card">
+              <div class="strength-icon">📈</div>
+              <div class="strength-name">Quick Learner</div>
+            </div>
+            <div class="strength-card">
+              <div class="strength-icon">🤝</div>
+              <div class="strength-name">Teamwork</div>
+            </div>
+          </div>
+          <div class="interests-row">
+            <span class="interest-tag">🎨 Crafting</span>
+            <span class="interest-tag">💃 Dancing</span>
+            <span class="interest-tag">📷 Photography</span>
+            <span class="interest-tag">🎬 Video Editing</span>
+            <span class="interest-tag">🎤 Oratory</span>
+          </div>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat-card glass-card">
+            <div class="stat-num" data-count="8">0</div>
+            <div class="stat-label">CGPA (out of 10)</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-num" data-count="4">0</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-num" data-count="2">0</div>
+            <div class="stat-label">Major Projects</div>
+          </div>
+          <div class="lang-card glass-card">
+            <div class="lang-title">Languages</div>
+            <div class="lang-list">
+              <span class="lang-chip">Telugu</span>
+              <span class="lang-chip">English</span>
+              <span class="lang-chip">Hindi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Skills</div>
+        <h2 class="section-title">Technical <span class="grad">Expertise</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <!-- Programming -->
+        <div class="skill-cat reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+            <div class="skill-cat-name">Programming</div>
+          </div>
+          <div class="skill-items">
+            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+          </div>
+          <div class="skill-bar-wrap" style="margin-top:16px">
+            <div class="skill-bar-info"><span>Python</span><span>85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-wrap" style="margin-top:10px">
+            <div class="skill-bar-info"><span>Java</span><span>75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+          </div>
+        </div>
+        <!-- Databases -->
+        <div class="skill-cat reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
+            <div class="skill-cat-name">Databases</div>
+          </div>
+          <div class="skill-items">
+            <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
+          </div>
+          <div class="skill-bar-wrap" style="margin-top:16px">
+            <div class="skill-bar-info"><span>MySQL</span><span>80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+          </div>
+        </div>
+        <!-- AI / ML -->
+        <div class="skill-cat reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-brain"></i></div>
+            <div class="skill-cat-name">AI / ML</div>
+          </div>
+          <div class="skill-items">
+            <span class="skill-tag">ML Algorithms</span>
+            <span class="skill-tag">Data Preprocessing</span>
+            <span class="skill-tag">Feature Engineering</span>
+            <span class="skill-tag">Model Evaluation</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">CNN</span>
+          </div>
+          <div class="skill-bar-wrap" style="margin-top:16px">
+            <div class="skill-bar-info"><span>ML / Data Science</span><span>82%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+          </div>
+        </div>
+        <!-- Web Technologies -->
+        <div class="skill-cat reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-globe"></i></div>
+            <div class="skill-cat-name">Web Technologies</div>
+          </div>
+          <div class="skill-items">
+            <span class="skill-tag"><i class="fab fa-html5"></i> HTML</span>
+            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS</span>
+            <span class="skill-tag"><i class="fab fa-js-square"></i> JavaScript</span>
+            <span class="skill-tag">Tailwind</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag"><i class="fab fa-react"></i> React.js</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+          <div class="skill-bar-wrap" style="margin-top:16px">
+            <div class="skill-bar-info"><span>Frontend (HTML/CSS/JS)</span><span>80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar-wrap" style="margin-top:10px">
+            <div class="skill-bar-info"><span>React.js</span><span>70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+          </div>
+        </div>
+        <!-- Cloud & Dev Tools -->
+        <div class="skill-cat reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-cloud"></i></div>
+            <div class="skill-cat-name">Cloud & Dev Tools</div>
+          </div>
+          <div class="skill-items">
+            <span class="skill-tag">Netlify</span>
+            <span class="skill-tag">Render</span>
+            <span class="skill-tag">Google Colab</span>
+            <span class="skill-tag"><i class="fab fa-figma"></i> Figma</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Canva</span>
+            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git & GitHub</span>
+          </div>
+        </div>
+        <!-- Soft Skills -->
+        <div class="skill-cat reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-star"></i></div>
+            <div class="skill-cat-name">Soft Skills</div>
+          </div>
+          <div class="skill-items">
+            <span class="skill-tag">Communication</span>
+            <span class="skill-tag">Teamwork</span>
+            <span class="skill-tag">Time Management</span>
+            <span class="skill-tag">Quick Learner</span>
+            <span class="skill-tag">Oratory</span>
+            <span class="skill-tag">Graphic Designing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Experience</div>
+        <h2 class="section-title">Professional <span class="grad">Journey</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="exp-timeline">
+        <div class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Java Developer Intern</div>
+              <div class="exp-company">Infosys</div>
+            </div>
+            <div class="exp-period">Feb – Apr 2025</div>
+          </div>
+          <ul class="exp-points">
+            <li>Developed a Java-based digital banking fraud detection system to monitor and detect suspicious transactions in real time.</li>
+            <li>Analyzed transaction data such as amount, location, and user behavior to identify unusual patterns using machine learning techniques.</li>
+            <li>Implemented ML techniques to improve fraud detection accuracy and reduce false positives significantly.</li>
+            <li>Integrated technologies like Java, Spring Boot, and MySQL for efficient backend and data management.</li>
+            <li>Enabled real-time alerts and preventive actions to enhance security and reduce financial risks.</li>
+          </ul>
+          <div class="exp-stack">
+            <span class="stack-badge">Java</span>
+            <span class="stack-badge">Spring Boot</span>
+            <span class="stack-badge">MySQL</span>
+            <span class="stack-badge">Machine Learning</span>
+            <span class="stack-badge">Real-time Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Projects</div>
+        <h2 class="section-title">Featured <span class="grad">Work</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1: E-Commerce -->
+        <div class="project-card reveal">
+          <div class="project-img project-ecom">
+            <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6c63ff" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="#a855f7" stop-opacity="0.2"/>
+                </linearGradient>
+              </defs>
+              <rect width="600" height="260" fill="url(#g1)"/>
+              <!-- Browser window -->
+              <rect x="60" y="30" width="480" height="200" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+              <rect x="60" y="30" width="480" height="28" rx="10" fill="rgba(108,99,255,0.3)"/>
+              <circle cx="82" cy="44" r="5" fill="#f87171"/>
+              <circle cx="100" cy="44" r="5" fill="#fbbf24"/>
+              <circle cx="118" cy="44" r="5" fill="#4ade80"/>
+              <!-- Nav bar -->
+              <rect x="76" y="70" width="450" height="16" rx="4" fill="rgba(255,255,255,0.08)"/>
+              <!-- Product cards -->
+              <rect x="80" y="100" width="120" height="100" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+              <rect x="90" y="108" width="100" height="55" rx="4" fill="rgba(108,99,255,0.2)"/>
+              <rect x="90" y="170" width="60" height="8" rx="3" fill="rgba(255,255,255,0.4)"/>
+              <rect x="90" y="182" width="40" height="6" rx="3" fill="rgba(108,99,255,0.6)"/>
+              <rect x="220" y="100" width="120" height="100" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(168,85,247,0.3)" stroke-width="1"/>
+              <rect x="230" y="108" width="100" height="55" rx="4" fill="rgba(168,85,247,0.2)"/>
+              <rect x="230" y="170" width="60" height="8" rx="3" fill="rgba(255,255,255,0.4)"/>
+              <rect x="230" y="182" width="40" height="6" rx="3" fill="rgba(168,85,247,0.6)"/>
+              <rect x="360" y="100" width="120" height="100" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(59,130,246,0.3)" stroke-width="1"/>
+              <rect x="370" y="108" width="100" height="55" rx="4" fill="rgba(59,130,246,0.2)"/>
+              <rect x="370" y="170" width="60" height="8" rx="3" fill="rgba(255,255,255,0.4)"/>
+              <rect x="370" y="182" width="40" height="6" rx="3" fill="rgba(59,130,246,0.6)"/>
+              <!-- Shopping cart icon -->
+              <g transform="translate(500, 44)">
+                <text font-size="16" fill="rgba(255,255,255,0.7)">🛒</text>
+              </g>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-title">E-Commerce Platform</div>
+            <div class="project-desc">A full-stack e-commerce website featuring user authentication, product listings, cart management, role-based access for admin and customers, and a complete shopping flow from product browsing to order confirmation.</div>
+            <div class="project-stack">
+              <span class="stack-badge">HTML</span>
+              <span class="stack-badge">CSS</span>
+              <span class="stack-badge">JavaScript</span>
+              <span class="stack-badge">Backend APIs</span>
+              <span class="stack-badge">Authentication</span>
+              <span class="stack-badge">Role-Based Access</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ChinmaiNatukula/E-Commerce-Web-Application-Project" class="btn-sm btn-sm-primary" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn-sm btn-sm-outline"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2: AI-Health Assist -->
+        <div class="project-card reveal">
+          <div class="project-img project-health">
+            <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="#6c63ff" stop-opacity="0.2"/>
+                </linearGradient>
+              </defs>
+              <rect width="600" height="260" fill="url(#g2)"/>
+              <!-- Heart monitor line -->
+              <polyline points="20,130 80,130 110,60 140,200 170,100 200,130 280,130 310,70 330,180 350,130 450,130 460,110 470,150 480,130 580,130" fill="none" stroke="rgba(108,99,255,0.6)" stroke-width="2"/>
+              <!-- Chat bubbles -->
+              <rect x="60" y="30" width="200" height="50" rx="14" fill="rgba(108,99,255,0.2)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+              <text x="80" y="52" font-size="11" fill="rgba(255,255,255,0.7)" font-family="sans-serif">AI Health Assistant 🤖</text>
+              <text x="80" y="68" font-size="10" fill="rgba(255,255,255,0.5)" font-family="sans-serif">Analyzing symptoms...</text>
+              <rect x="340" y="155" width="210" height="55" rx="14" fill="rgba(74,222,128,0.15)" stroke="rgba(74,222,128,0.3)" stroke-width="1"/>
+              <text x="360" y="177" font-size="11" fill="rgba(255,255,255,0.7)" font-family="sans-serif">Prediction: Possible Flu ✓</text>
+              <text x="360" y="193" font-size="10" fill="rgba(255,255,255,0.5)" font-family="sans-serif">Recommend: Rest + Fluids</text>
+              <text x="360" y="204" font-size="10" fill="rgba(255,255,255,0.5)" font-family="sans-serif">Confidence: 87%</text>
+              <!-- Brain / CNN icon -->
+              <circle cx="300" cy="130" r="40" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.4)" stroke-width="2"/>
+              <text x="283" y="137" font-size="22" fill="rgba(255,255,255,0.8)">🧠</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-title">AI-Health Assist</div>
+            <div class="project-desc">An intelligent health assistant application that predicts possible diseases and suggests precautions based on user symptoms. Built with CNN and ML models, it analyzes patterns for early detection and recommends when to consult a doctor.</div>
+            <div class="project-stack">
+              <span class="stack-badge">Python</span>
+              <span class="stack-badge">Machine Learning</span>
+              <span class="stack-badge">CNN</span>
+              <span class="stack-badge">NumPy</span>
+              <span class="stack-badge">Pandas</span>
+              <span class="stack-badge">Data Preprocessing</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ChinmaiNatukula/HealthAssist-ai" class="btn-sm btn-sm-primary" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn-sm btn-sm-outline"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Education</div>
+        <h2 class="section-title">Academic <span class="grad">Timeline</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-header">
+            <div class="edu-degree">B.Tech – AI & ML</div>
+            <div class="exp-period">2022 – 2026</div>
+          </div>
+          <div class="edu-school">QIS College of Engineering and Technology</div>
+          <div class="edu-location">Markapur, Andhra Pradesh</div>
+          <div class="edu-grade">CGPA: 8.35</div>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-icon">📚</div>
+          <div class="edu-header">
+            <div class="edu-degree">Intermediate – MPC</div>
+            <div class="exp-period">2020 – 2022</div>
+          </div>
+          <div class="edu-school">Kamala Junior College</div>
+          <div class="edu-location">Andhra Pradesh</div>
+          <div class="edu-grade">Score: 9.0 / 10</div>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-icon">🏫</div>
+          <div class="edu-header">
+            <div class="edu-degree">SSC (10th Grade)</div>
+            <div class="exp-period">2020</div>
+          </div>
+          <div class="edu-school">Om Sai Vikas Vidyaniketan High School</div>
+          <div class="edu-location">Andhra Pradesh</div>
+          <div class="edu-grade">Score: 9.39 / 10</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Certifications</div>
+        <h2 class="section-title">Achievements & <span class="grad">Credentials</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <div class="cert-logo">📊</div>
+          <div class="cert-name">Data Science</div>
+          <div class="cert-issuer">IBM</div>
+          <div class="cert-badge">Certified</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-logo">☕</div>
+          <div class="cert-name">Programming with Java</div>
+          <div class="cert-issuer">Infosys</div>
+          <div class="cert-badge">Certified</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-logo">🤖</div>
+          <div class="cert-name">Career Essentials in Generative AI</div>
+          <div class="cert-issuer">Microsoft & LinkedIn</div>
+          <div class="cert-badge">Certified</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-logo">🐍</div>
+          <div class="cert-name">Python Essentials</div>
+          <div class="cert-issuer">Cisco</div>
+          <div class="cert-badge">Certified</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Get In <span class="grad">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="contact-label">Email</div>
+              <a href="mailto:natukulachinmai@gmail.com">natukulachinmai@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="contact-label">Phone</div>
+              <a href="tel:+919381143868">+91 9381143868</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="contact-label">Location</div>
+              <span>Markapur, Andhra Pradesh, India</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <a href="https://linkedin.com/in/natukula-chinmai" target="_blank">View Profile</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <a href="https://github.com/natukulachinmai" target="_blank">View Projects</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="glass-card" style="padding:32px">
+            <div class="contact-form" id="contact-form">
+              <div class="form-group">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-input" id="f-name" placeholder="Your Name">
+                <div class="form-error" id="e-name">Please enter your name</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-input" id="f-email" placeholder="Your Email">
+                <div class="form-error" id="e-email">Please enter a valid email</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Subject</label>
+                <input type="text" class="form-input" id="f-subject" placeholder="Subject">
+                <div class="form-error" id="e-subject">Please enter a subject</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Message</label>
+                <textarea class="form-textarea" id="f-msg" placeholder="Your Message"></textarea>
+                <div class="form-error" id="e-msg">Please enter your message</div>
+              </div>
+              <div class="form-success" id="form-success">🎉 Message sent successfully! I'll get back to you soon.</div>
+              <button class="btn btn-primary" id="send-btn" style="width:100%;justify-content:center">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/natukula-chinmai" class="social-link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/natukulachinmai" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:natukulachinmai@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Natukula Chinmai. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scroll-top" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
